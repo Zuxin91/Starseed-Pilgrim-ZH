@@ -1,0 +1,14 @@
+# Local game backups created by tools/install.ps1
+/backup/
+
+# Generated proof sheets and Python caches
+/source/preview/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+

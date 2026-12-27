@@ -1,0 +1,11 @@
+* text=auto
+*.png binary
+*.swf binary
+*.ttf binary
+*.ps1 text
+*.md text
+*.txt text
+*.json text
+*.py text
+*.as text
+
