@@ -14,6 +14,7 @@
 本仓库提供完整、可恢复的简体中文汉化：
 
 - `release/Starseed Pilgrim.swf`：可以直接替换使用的正式中文补丁。
+- `release/星种朝圣者_汉化补丁_v1.0.0.zip`：面向玩家的发布压缩包，内含中文补丁、使用说明和字体许可。
 - `source/`：汉化后的 ActionScript 源码、点阵字库资源、构建与排版校验脚本。
 - `docs/`：实机截图与排版校样。
 - `fonts/`：重建字库所需的 Fusion Pixel Font 字体及 OFL 许可。
@@ -38,6 +39,8 @@
 ## 获取与安装
 
 请先拥有并安装正版《Starseed Pilgrim》。本仓库不包含游戏安装程序或 `Starseed Pilgrim.exe`。
+
+只想下载一个整包时，可以直接取 [release/星种朝圣者_汉化补丁_v1.0.0.zip](release/星种朝圣者_汉化补丁_v1.0.0.zip)，解压后按包内 `使用说明.txt` 操作。
 
 ### 方式一：手动替换
 
@@ -97,6 +100,8 @@ powershell -ExecutionPolicy Bypass -File ".\tools\restore.ps1"
 ├─ NOTICE.md
 ├─ release/
 │  ├─ Starseed Pilgrim.swf          # 正式中文补丁
+│  ├─ 星种朝圣者_汉化补丁_v1.0.0.zip  # 发布用整包
+│  ├─ 使用说明.txt
 │  └─ SHA256SUMS.txt
 ├─ source/
 │  ├─ Main.as                       # 右键菜单、窗口标题、隐藏版本信息
@@ -212,4 +217,3 @@ $scripts = "C:\temp\changed-scripts"
 - 中文字形：[Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)（TakWolf），SIL Open Font License 1.1，许可全文见 [fonts/OFL.txt](fonts/OFL.txt)。
 - 反编译与重打包：[JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler)。
 - 本项目是非官方的爱好者汉化，与原作者及发行方无关。原版游戏代码、名称、美术、音乐与文本的版权归各自权利人所有；补丁仅供已合法拥有游戏的玩家使用。完整声明见 [NOTICE.md](NOTICE.md)。
-

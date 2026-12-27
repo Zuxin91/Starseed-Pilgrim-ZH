@@ -1,0 +1,39 @@
+《星种朝圣者》（Starseed Pilgrim）简体中文汉化补丁
+版本：v1.0.0
+适用：Steam / Adobe AIR 1.0 版（updated: apr 08 2013）
+
+一、安装
+1. 请先确认已拥有并安装正版《Starseed Pilgrim》。
+2. 完全关闭游戏。
+3. 建议先备份游戏目录里的原版 Starseed Pilgrim.swf。
+4. 把本压缩包“中文补丁”文件夹中的 Starseed Pilgrim.swf
+   复制到游戏安装目录，覆盖同名文件。
+   Steam 默认路径通常为：
+   Steam\steamapps\common\Starseed Pilgrim\
+5. 正常启动游戏。窗口标题应显示“星种朝圣者”，主菜单文字应为中文。
+
+二、恢复英文原版
+方法 A：把安装前备份的原版 Starseed Pilgrim.swf 覆盖回游戏目录。
+方法 B：在 Steam 中右键游戏 → 属性 → 已安装文件 → 验证游戏文件完整性。
+         Steam 会重新下载英文原版。
+        注意：此操作会撤销汉化；如需中文，重新覆盖中文补丁即可。
+
+三、压缩包内容
+中文补丁\Starseed Pilgrim.swf   中文版游戏资源补丁
+字体许可\Fusion-Pixel-OFL.txt   中文点阵字体许可（SIL OFL 1.1）
+使用说明.txt                    本文件
+
+四、说明
+- 只替换 Starseed Pilgrim.swf，不需要替换 Starseed Pilgrim.exe。
+- 未修改游戏图片、音乐、关卡布局、可执行文件或存档格式。
+- 开发者姓名保留拉丁字母原文；原版英文像素字体继续用于字母、数字和方向箭头。
+- 本补丁主要面向已经拥有正版的玩家；请勿将其作为独立游戏再分发或销售。
+- 本补丁是非官方爱好者汉化，与原作者及发行方无关。
+
+五、更多信息
+源码、完整 README、截图、字体许可以及安装/恢复脚本见 GitHub 仓库：
+  （请在此处填写你的仓库地址）
+
+原版游戏：game by droqen，art by renton，sound design by ryan roth。
+中文字形：Fusion Pixel Font（TakWolf），SIL Open Font License 1.1。
+项目地址：https://github.com/TakWolf/fusion-pixel-font
